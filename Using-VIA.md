@@ -1,4 +1,4 @@
-In order to use VIA to map your keyboard, you must first flash the via firmware to your board.  If you are already running the default version of this firmware, you can simply flash the via firmware provided through DFU.
+In order to use VIA to map your keyboard, you must first flash the via firmware to your board.  If you are already running the default firmware from this repo, you can simply flash the via firmware provided through DFU.  If you are running the stock firmware that came with your board, please read the information on [ISP flashing](https://github.com/datafx/XO87/wiki/ISP-Flashing).
 
 Download VIA from from [here](https://github.com/the-via/releases/releases/latest) and install it on your computer.
 
