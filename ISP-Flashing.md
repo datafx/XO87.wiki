@@ -13,6 +13,8 @@ Do not have your keyboard plugged in while you are hooking up your ISP flasher o
 
 Once you have your ISP flasher hooked up to your pcb, you can flash the production hex file to the board with [AVRDUDE](https://www.nongnu.org/avrdude/).  Use the following command when flashing.<br>
 
+
 `sudo avrdude -c avrisp -P /dev/ttyACM0 -p usb646 -U flash:w:monstargear_xo87_rgb_via_prodution.hex:i -b 19200`<br>
 
 If flashing from Microsoft Windows, replace /dev/ttyACM0 with the com port on which your ISP flasher was detected.
+![](https://i.imgur.com/gBPgFjF.jpeg)
